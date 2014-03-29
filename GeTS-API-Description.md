@@ -2,6 +2,10 @@
 [Authorization using Google account](#googleAuth)  
 [Load points](#loadPoints)  
 [Get Categories](#getCategories)  
+[Create track](#createTrack)  
+[Load tracks list](#loadTracks)  
+[Load track](#loadTrack)  
+[Delete track](#deleteTrack)  
 
 <a name="googleAuth"/>
 ## Authorization using Google account
@@ -159,3 +163,157 @@ Tag "categories" contains list of categories placed in tags "category". Each tag
 * _name_ - category's name (string)
 * _description_ - category's description (string)
 * _url_ - category's url (string)
+
+<a name="createTrack"/>
+## Create track
+
+Method creates new track.
+
+**Request should be http://oss.fruct.org/projects/gets/service/createTrack.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <name>...</name>
+        <description>...</description>
+        <url>...</url>
+        <lang>...</lang>
+    </params>
+</request>
+```    
+                    
+* _auth_token_ - auth token string (string)
+* _name_ - name of new track (string)
+* _description_ - track's description (string)
+* _url_ - track's url (string)
+* _lang_ - track's language (language code string)
+* _category_id_ - id of track's category
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content/>
+</response>
+```
+
+<a name="loadTracks"/>
+## Load tracks
+
+Method loads track list.
+
+**Request should be http://oss.fruct.org/projects/gets/service/loadTracks.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <category_name>...</category_name>
+    </params>
+</request>
+```                        
+
+* _auth_token_ - auth token string (string, optional)
+* _category_name_ - filter tracks by category (string, optional)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content>
+        <tracks>
+            <track>
+                <name>...</name>
+                <description>...</description>
+                <category_id>...</category_id>
+            </track>
+        </tracks>
+    </content>
+</response>
+```                        
+
+Response contains tracks with given category name.
+
+* _name_ - track's name (string)
+* _description_ - track's description (string)
+* _category_id_ - id of track's category(string)
+
+<a name="loadTrack"/>
+## Load track
+
+Method loads content of track.
+
+**Request should be http://oss.fruct.org/projects/gets/service/loadTrack.php**
+
+**Request:**
+
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <category_name>...</category_name>
+    </params>
+</request>
+```
+                        
+* _auth_token_ - auth token string (string, optional)
+* _name_ - name of track (string)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content>
+        % data in KML format %
+    </content>
+</response>
+```
+                        
+Response contains tracks points in KML format with optional data in ExtendedData tag.
+
+<a name="deleteTrack"/>
+## Delete track
+
+Method deletes existing track.
+
+**Request should be http://oss.fruct.org/projects/gets/service/deleteTrack.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <name>...</name>
+    </params>
+</request>
+```
+                        
+* _auth_token_ - auth token string (string)
+* _name_ - name of track (string)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>Channel successfully removed</message>
+    </status>
+    <content>Removed 1 channel(s)</content>
+</response>
+```                      
+
+                        
+
+
