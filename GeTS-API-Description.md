@@ -8,7 +8,68 @@
 
 Authorization using Google OAuth2 is performed in 2 steps.
 
-**First step.** Client sends empty requests. In response server will send an id and a redirect link. Then client must to open this redirect link in a web browser, so that user can enter their authorization data. An id will be used in the second step, so client must to save it.
+**First step.** Client sends empty request. In response server will send an id and a redirect link. Then client must to open this redirect link in a web browser or some web view, so that user can enter their authorization data. An id will be used in the second step, so client must to save it.
+
+**Request should be http://oss.fruct.org/projects/gets/service/userLogin.php**
+
+**Request for the first step:**
+```
+<request>
+    <params></params>
+</request>
+```
+
+**Response for the first step:**
+```
+<response>
+    <status>
+        <code>2</code>
+        <message>redirect</message>
+    </status>
+    <content>
+        <id>...</id>
+        <redirect_url>...</redirect_url>
+    </content>
+</response>
+```
+
+* _id_ - id string
+* _redirect_url_ - url string
+
+_Note:_ code for all redirect responses is **2**.
+
+**Second step.** After user has entered their data and pressed OK on this web page will appear a 
+status of authorization (in case of success - Login success). Then the web page must be closed 
+(it will happen automatically, if a web browser supports javascript). Client must receive some signal 
+from a web browser about authorization's status (it could be just a signal on web browser closing). 
+Now when client is sure that authorization in Google is successful, it sends second request to server. 
+This request must contain id. In response server will send auth token.
+
+**Request for the second step:**
+```
+<request>
+    <params>
+        <id>...</id>
+    </params>
+</request>
+```
+
+_id_ - id which was received in the first step
+
+**Response for the second step:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content>
+        <auth_token>...</auth_token>
+    </content>
+</response>
+```
+
+* _auth_token_ - auth token string
 
 <a name="loadPoints"/>
 ## Load points
