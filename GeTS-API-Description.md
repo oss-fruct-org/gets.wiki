@@ -88,7 +88,7 @@ Loads points for circle defined by given: category, radius, latitude and longitu
     <params>
         <auth_token>...</auth_token>
         <latitude>...</latitude>
-        <longitude>...</longitude>sss
+        <longitude>...</longitude>
         <radius>...</radius>
         <category_id>...</category_id>
     </params>
