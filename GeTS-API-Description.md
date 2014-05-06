@@ -6,6 +6,7 @@
 [Load tracks list](#loadTracks)  
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
+[Add point](#addPoint)  
 
 <a name="googleAuth"/>
 ## Authorization using Google account
@@ -316,8 +317,49 @@ Method deletes existing track.
     </status>
     <content>Removed 1 channel(s)</content>
 </response>
-```                      
+```
 
-                        
+<a name="addPoint"/>
+## Add point
 
+Add point to given track
 
+**Request should be http://oss.fruct.org/projects/gets/service/addPoint.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <channel>...</channel>
+        <title>...</title>
+        <description>...</description>
+        <link>...</link>
+        <latitude>...</latitude>
+        <longitude>...</longitude>
+        <altitude>...</altitude>
+        <time>...</time>
+    </params>
+</request>
+```
+
+* _auth_token_ - auth token string
+* _channel_ - channel to add point
+* _title_ - Title of point
+* _description_ - Description of point
+* _latitude_ - float value
+* _longitude_ - float value
+* _altitude_ - float value
+* _link_ - URL
+* _time_ - time in format **dd MM yyyy HH:mm:ss.SSS**
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+</response>
+```
