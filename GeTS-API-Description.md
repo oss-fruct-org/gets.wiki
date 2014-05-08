@@ -185,6 +185,7 @@ Method creates new track.
         <description>...</description>
         <url>...</url>
         <lang>...</lang>
+        <update>...</update>
     </params>
 </request>
 ```    
@@ -195,6 +196,7 @@ Method creates new track.
 * _url_ - track's url (string)
 * _lang_ - track's language (language code string)
 * _category_id_ - id of track's category
+* _update_ - should track be updated if exists (boolean, optional, default=false)
 
 **Response:**
 ```
