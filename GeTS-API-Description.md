@@ -1,14 +1,14 @@
 ##### Table of Contents
-[Authorization using Google account](#googleAuth)
-[Load points](#loadPoints)
-[Get Categories](#getCategories)
-[Create track](#createTrack)
-[Load tracks list](#loadTracks)
-[Load track](#loadTrack)
-[Delete track](#deleteTrack)
-[Add point](#addPoint)
-[Delete point](#deletePoint)
-[Update point](#updatePoint)
+[Authorization using Google account](#googleAuth)  
+[Load points](#loadPoints)  
+[Get Categories](#getCategories)  
+[Create track](#createTrack)  
+[Load tracks list](#loadTracks)  
+[Load track](#loadTrack)  
+[Delete track](#deleteTrack)  
+[Add point](#addPoint)  
+[Delete point](#deletePoint)  
+[Update point](#updatePoint)  
 
 <a name="googleAuth"/>
 ## Authorization using Google account
