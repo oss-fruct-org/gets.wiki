@@ -2,7 +2,7 @@
 [Authorization using Google account](#googleAuth)  
 [Load points](#loadPoints)  
 [Get Categories](#getCategories)  
-[Create track](#createTrack)  
+[Create or update track](#createTrack)  
 [Load tracks list](#loadTracks)  
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
@@ -172,9 +172,9 @@ Tag "categories" contains list of categories placed in tags "category". Each tag
 * _url_ - category's url (string)
 
 <a name="createTrack"/>
-## Create track
+## Create or update track
 
-Method creates new track.
+Method creates or updates track.
 
 **Request should be http://oss.fruct.org/projects/gets/service/createTrack.php**
 
