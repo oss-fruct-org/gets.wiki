@@ -1,12 +1,14 @@
 ##### Table of Contents
-[Authorization using Google account](#googleAuth)  
-[Load points](#loadPoints)  
-[Get Categories](#getCategories)  
-[Create track](#createTrack)  
-[Load tracks list](#loadTracks)  
-[Load track](#loadTrack)  
-[Delete track](#deleteTrack)  
-[Add point](#addPoint)  
+[Authorization using Google account](#googleAuth)
+[Load points](#loadPoints)
+[Get Categories](#getCategories)
+[Create track](#createTrack)
+[Load tracks list](#loadTracks)
+[Load track](#loadTrack)
+[Delete track](#deleteTrack)
+[Add point](#addPoint)
+[Delete point](#deletePoint)
+[Update point](#updatePoint)
 
 <a name="googleAuth"/>
 ## Authorization using Google account
@@ -354,6 +356,92 @@ Add point to given track
 * _altitude_ - float value
 * _link_ - URL
 * _time_ - time in format **dd MM yyyy HH:mm:ss.SSS**
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+</response>
+```
+
+<a name="updatePoint"/>
+## Update point
+
+Update point in given track
+
+**Request should be http://oss.fruct.org/projects/gets/service/updatePoint.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <channel>...</channel>
+        <category_id>...</category_id>
+
+        <name>...</name>
+
+        <title>...</title>
+        <description>...</description>
+        <link>...</link>
+        <latitude>...</latitude>
+        <longitude>...</longitude>
+        <altitude>...</altitude>
+    </params>
+</request>
+```
+
+* _auth_token_ - auth token string
+* _channel_ - channel from which to delete point
+* _name_ - old point title (optional)
+* _channel_id - old point category id (optional)
+
+Any parameters can be omitted
+* _title_ - New title of point
+* _description_ - New description of point
+* _latitude_ - New latitude
+* _longitude_ - New longitude
+* _altitude_ - New altitude
+* _link_ - New uRL
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+</response>
+```
+
+<a name="deletePoint"/>
+## Delete point
+
+Delete point from given track
+
+**Request should be http://oss.fruct.org/projects/gets/service/deletePoint.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <channel>...</channel>
+        <category_id>...</category_id>
+        <name>...</name>
+    </params>
+</request>
+```
+
+* _auth_token_ - auth token string
+* _channel_ - channel from which to delete point
+* _name_ - old point title (optional)
+* _channel_id - old point category id (optional)
 
 **Response:**
 
