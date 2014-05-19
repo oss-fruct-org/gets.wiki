@@ -106,7 +106,7 @@ Loads points for circle defined by given: category, radius, latitude and longitu
 * _category_id_ - id of category - integer (category ID can be obtained by getCategories request)
 * _space_ - [(all, public, private) default=all] this field is used for determine the space from 
             which to retrieve data. If auth_token wasn't set this field can not be used, because in this 
-            case only public data can be retrieved.
+            case only public data can be retrieved. (optional)
 
 Points can be retrieved by: only category_name, or latitude and longitude and radius, or combination of both previous possibilities.
 
