@@ -14,3 +14,10 @@
 1. добавить в базу дополнительные таблицы описанные в каталоге [db](https://github.com/oss-fruct-org/gets/tree/master/db) репозитория проекта
 
 1. выполнить развертывание и подключение сервера GeTS
+
+## Настройка GeTS
+
+1. На сайте https://console.developers.google.com создается новый проект и подключаются следующие API:
+* 
+
+1. В файле service/include/config.inc указываются адрес сервера geo2tag, адрес сервиса GeTS и параметры работы с Google.
