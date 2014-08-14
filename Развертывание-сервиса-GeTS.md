@@ -17,7 +17,6 @@
 
 ## Настройка GeTS
 
-1. На сайте https://console.developers.google.com создается новый проект и подключаются следующие API:
-* 
+1. На сайте https://console.developers.google.com создается новый проект и в разделе credentials создается новый client ID для веб приложений.
 
 1. В файле service/include/config.inc указываются адрес сервера geo2tag, адрес сервиса GeTS и параметры работы с Google.
