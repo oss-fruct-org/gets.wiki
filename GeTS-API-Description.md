@@ -15,7 +15,7 @@
 
 Authorization using Google OAuth2 is performed in 2 steps.
 
-**First step.** Client sends empty request. In response server will send an id and a redirect link. Then client must to open this redirect link in a web browser or some web view, so that user can enter their authorization data. An id will be used in the second step, so client must to save it.
+**First step.** Client sends empty request. In response server will send an id and a redirect link. Then client must open this redirect link in a web browser or some web view, so that user can enter their authorization data. An id will be used in the second step, so client must save it.
 
 **Request should be http://oss.fruct.org/projects/gets/service/userLogin.php**
 
@@ -46,7 +46,7 @@ Authorization using Google OAuth2 is performed in 2 steps.
 _Note:_ code for all redirect responses is **2**.
 
 **Second step.** After user has entered their data and pressed OK on this web page will appear a 
-status of authorization (in case of success - Login success). Then the web page must be closed 
+status of authorization (in case of success - Login success). Then a web page must be closed 
 (it will happen automatically, if a web browser supports javascript). Client must receive some signal 
 from a web browser about authorization's status (it could be just a signal on web browser closing). 
 Now when client is sure that authorization in Google is successful, it sends second request to server. 
@@ -326,7 +326,7 @@ Method deletes existing track.
 <a name="addPoint"/>
 ## Add point
 
-Add point to given track
+Add point to given track.
 
 **Request should be http://oss.fruct.org/projects/gets/service/addPoint.php**
 
@@ -371,7 +371,7 @@ Add point to given track
 <a name="updatePoint"/>
 ## Update point
 
-Update point in given track
+Update point in given track.
 
 **Request should be http://oss.fruct.org/projects/gets/service/updatePoint.php**
 
@@ -398,7 +398,7 @@ Update point in given track
 * _auth_token_ - auth token string
 * _channel_ - channel from which to delete point
 * _name_ - old point title (optional)
-* _channel_id - old point category id (optional)
+* _category_id_ - old point category id (optional)
 
 Any parameters can be omitted
 * _title_ - New title of point
@@ -422,7 +422,7 @@ Any parameters can be omitted
 <a name="deletePoint"/>
 ## Delete point
 
-Delete point from given track
+Delete point from given track.
 
 **Request should be http://oss.fruct.org/projects/gets/service/deletePoint.php**
 
@@ -440,8 +440,8 @@ Delete point from given track
 
 * _auth_token_ - auth token string
 * _channel_ - channel from which to delete point
-* _name_ - old point title (optional)
-* _channel_id - old point category id (optional)
+* _category_id_ - point category id (optional)
+* _name_ - point title (optional)
 
 **Response:**
 
