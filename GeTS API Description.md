@@ -386,6 +386,11 @@ Add point to given track.
         <longitude>...</longitude>
         <altitude>...</altitude>
         <time>...</time>
+        <extended_data>
+            <uuid>...</uuid>
+            <lang>ru</lang>
+            ...
+        </extended_data>
     </params>
 </request>
 ```
@@ -393,12 +398,13 @@ Add point to given track.
 * _auth_token_ - auth token string
 * _channel_ - channel to add point
 * _title_ - Title of point
-* _description_ - Description of point
+* _description_ - Description of point (optional)
+* _link_ - URL (optional)
 * _latitude_ - float value
 * _longitude_ - float value
 * _altitude_ - float value
-* _link_ - URL
 * _time_ - time in format **dd MM yyyy HH:mm:ss.SSS**
+* _extended_data_ - any extra data
 
 **Response:**
 
