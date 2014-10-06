@@ -471,7 +471,7 @@ Any parameters can be omitted
 <a name="deletePoint"/>
 ## Delete point
 
-Delete point from given track.
+Delete point from given track or category
 
 **Request should be http://oss.fruct.org/projects/gets/service/deletePoint.php**
 
@@ -480,17 +480,31 @@ Delete point from given track.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <channel>...</channel>
+
+        <track_name>...</track_name>
         <category_id>...</category_id>
+
         <name>...</name>
+        <uuid>...</uuid>
+        <latitude>...</latitude>
+        <longitude>...</longitude>
+        <time>...</time>
+        <description>...</description>
     </params>
 </request>
 ```
 
 * _auth_token_ - auth token string
-* _channel_ - channel from which to delete point
-* _category_id_ - point category id (optional)
+
+* _track_name_ - channel from which to delete point OR
+* _category_id_ - point category id 
+
 * _name_ - point title (optional)
+* _uuid_ - point uuid (optional)
+* _latitude_ - point latitude (optional)
+* _longitude_ - point longitude (optional)
+* _time_ - point time (optional)
+* _description_ - point description (optional)
 
 **Response:**
 
