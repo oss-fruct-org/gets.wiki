@@ -250,7 +250,9 @@ Method creates or updates track.
         <code>0</code>
         <message>success</message>
     </status>
-    <content/>
+    <content>
+        <track_id>new_track_id</track_id>
+    </content>
 </response>
 ```
 
