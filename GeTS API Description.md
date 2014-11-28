@@ -433,7 +433,7 @@ Update point in given track.
         <auth_token>...</auth_token>
         <channel>...</channel>
         <category_id>...</category_id>
-
+        <uuid>...</uuid>
         <name>...</name>
 
         <title>...</title>
