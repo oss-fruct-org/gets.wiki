@@ -431,10 +431,10 @@ Update point in given track.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <channel>...</channel>
-        <category_id>...</category_id>
         <uuid>...</uuid>
+        <channel>...</channel>
         <name>...</name>
+        <category_id>...</category_id>
 
         <title>...</title>
         <description>...</description>
