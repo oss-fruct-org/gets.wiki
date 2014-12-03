@@ -289,6 +289,10 @@ Method loads track list.
                 <name>...</name>
                 <description>...</description>
                 <category_id>...</category_id>
+                <lang>...</lang>
+                <hname>...</hname>
+                <photoUrl>http://example.com/image.png</photoUrl>
+                <access>rw</access>
             </track>
         </tracks>
     </content>
@@ -297,9 +301,13 @@ Method loads track list.
 
 Response contains tracks with given category name.
 
-* _name_ - track's name (string)
+* _name_ - track's id (string)
 * _description_ - track's description (string)
 * _category_id_ - id of track's category(string)
+* _lang_ - language in format ru_RU, en_US, ...
+* _hname_ - human readable name
+* _photoUrl_ - url of track's photo (if exists)
+* _access_ - string "r" or "rw"
 
 <a name="loadTrack"/>
 ## Load track
