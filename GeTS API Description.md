@@ -450,6 +450,9 @@ Update point in given track.
         <latitude>...</latitude>
         <longitude>...</longitude>
         <altitude>...</altitude>
+        <extended_data>
+            ...
+        </extended_data>
     </params>
 </request>
 ```
