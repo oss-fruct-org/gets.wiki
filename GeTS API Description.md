@@ -293,6 +293,7 @@ Method loads track list.
                 <hname>...</hname>
                 <photoUrl>http://example.com/image.png</photoUrl>
                 <access>rw</access>
+                <published>true</published>
             </track>
         </tracks>
     </content>
@@ -308,6 +309,7 @@ Response contains tracks with given category name.
 * _hname_ - human readable name
 * _photoUrl_ - url of track's photo (if exists)
 * _access_ - string "r" or "rw"
+* _published_ - is track published (boolean)
 
 <a name="loadTrack"/>
 ## Load track
