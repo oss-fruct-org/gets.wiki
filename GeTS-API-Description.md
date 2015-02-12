@@ -160,6 +160,7 @@ Method returns list of point's categories which are available in GeTS service.
                 <name>...</name>
                 <description>...</description>
                 <url>...</url>
+                <default>...</default>
             </category>
         </categories>
     </content> 
@@ -172,6 +173,7 @@ Tag "categories" contains list of categories placed in tags "category". Each tag
 * _name_ - category's name (string)
 * _description_ - category's description (string)
 * _url_ - category's url (string)
+* _default_ - defined if category will be used by default (always true)
 
 <a name="addCategory">
 ### Add Category
@@ -230,6 +232,7 @@ Method creates or updates track.
         <description>...</description>
         <url>...</url>
         <lang>...</lang>
+        <category_id>...</category_id>
         <update>...</update>
     </params>
 </request>
