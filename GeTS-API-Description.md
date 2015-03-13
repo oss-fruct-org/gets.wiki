@@ -393,7 +393,7 @@ Add point to given track.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <channel>...</channel>
+        <channel>...</channel> <!-- or <category_id>...</category_id>
         <title>...</title>
         <description>...</description>
         <link>...</link>
@@ -412,6 +412,7 @@ Add point to given track.
 
 * _auth_token_ - auth token string
 * _channel_ - channel to add point
+* _category_id_ - category id to add point
 * _title_ - Title of point
 * _description_ - Description of point (optional)
 * _link_ - URL (optional)
