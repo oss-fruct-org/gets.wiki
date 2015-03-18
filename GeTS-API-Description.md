@@ -411,6 +411,10 @@ Add point to given track.
             <lang>ru</lang>
             ...
         </extended_data>
+        <photos>
+            <photo>...</photo>
+            ....
+        </photos>
     </params>
 </request>
 ```
@@ -426,6 +430,7 @@ Add point to given track.
 * _altitude_ - float value
 * _time_ - time in format **dd MM yyyy HH:mm:ss.SSS**
 * _extended_data_ - any extra data
+* _photos_ - photos of points (optional)
 
 **Response:**
 
