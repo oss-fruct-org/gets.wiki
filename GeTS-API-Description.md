@@ -164,6 +164,7 @@ Method returns list of point's categories which are available in GeTS service.
                 <description>...</description>
                 <url>...</url>
                 <default>...</default>
+                <published>...</published>
             </category>
         </categories>
     </content> 
@@ -177,6 +178,7 @@ Tag "categories" contains list of categories placed in tags "category". Each tag
 * _description_ - category's description (string)
 * _url_ - category's url (string)
 * _default_ - defined if category will be used by default (always true)
+* _published_ - is category published (boolean). Field presents only if auth_token provided. 
 
 <a name="addCategory">
 ### Add Category
