@@ -125,7 +125,7 @@ Points can be retrieved by: only category_name, or latitude and longitude and ra
 ```
 
 Extra points data will be placed inside ExtendedData tag.
-If point has many photos, they will be placed in tags <gets:photo></gets:photo> inside ExtendedData tag.
+If point has many photos, they will be placed in tags `<gets:photo></gets:photo>` inside ExtendedData tag.
 
 ## Categories
 
