@@ -440,8 +440,15 @@ Add point to given track.
         <code>...</code>
         <message>...</message>
     </status>
+    <content>
+        <kml>
+
+        </kml>
+    </content>
 </response>
 ```
+
+Response contains kml of created point
 
 <a name="updatePoint"/>
 ## Update point
