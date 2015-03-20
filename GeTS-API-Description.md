@@ -276,7 +276,7 @@ Method loads track list.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <category_name>...</category_name>
+        <name>...</name>
     </params>
 </request>
 ```                        
