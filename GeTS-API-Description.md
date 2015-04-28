@@ -302,6 +302,12 @@ Method loads track list.
                 <photoUrl>http://example.com/image.png</photoUrl>
                 <access>rw</access>
                 <published>true</published>
+                <shares>
+                    <share>
+                        <key>...</key>
+                        <remain>...</remain>
+                    </share>
+                </shares>
             </track>
         </tracks>
     </content>
@@ -318,6 +324,7 @@ Response contains tracks with given category name.
 * _photoUrl_ - url of track's photo (if exists)
 * _access_ - string "r" or "rw"
 * _published_ - is track published (boolean)
+* _shares_ - shows keys for private track. remain '-1' means unlimited share
 
 <a name="loadTrack"/>
 ## Load track
