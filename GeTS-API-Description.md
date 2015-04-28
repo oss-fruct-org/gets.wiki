@@ -686,3 +686,33 @@ Error codes:
 * 1 - key invalid
 * 2 - key expired
 * 3 - channel already subscribed
+
+<a name="unsubscribeTrack">
+### Unsubscribe track
+
+**Request: http://oss.fruct.org/projects/gets/service/sharing/unsubscribeTrack.php**
+```
+<request>
+  <params>
+    <auth_token>...</auth_token>
+    <track_id>...</track_id>
+  </params>
+</request>
+```
+
+* _auth_token_ - auth token string (string)
+* _track_id_ - track id to unsubscribe (string)
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+    <content>
+...
+    </content> 
+</response>
+```
