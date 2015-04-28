@@ -478,7 +478,7 @@ Response contains kml of created point
 <a name="updatePoint"/>
 ## Update point
 
-Update point in given track.
+Update point in given track or category.
 
 **Request should be http://oss.fruct.org/projects/gets/service/updatePoint.php**
 
@@ -501,6 +501,9 @@ Update point in given track.
         <extended_data>
             ...
         </extended_data>
+        <photos>
+           <photo>...</photo>
+        </photos>
     </params>
 </request>
 ```
@@ -560,12 +563,7 @@ Delete point from given track or category
 * _track_name_ - channel from which to delete point OR
 * _category_id_ - point category id 
 
-* _name_ - point title (optional)
-* _uuid_ - point uuid (optional)
-* _latitude_ - point latitude (optional)
-* _longitude_ - point longitude (optional)
-* _time_ - point time (optional)
-* _description_ - point description (optional)
+* optional fields to filter points
 
 **Response:**
 
