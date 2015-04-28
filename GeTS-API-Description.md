@@ -276,23 +276,13 @@ Method loads track list.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <track_id>...</track>
+        <name>...</name>
     </params>
 </request>
-```
-or
-```
-<request>
-    <params>
-        <auth_token>...</auth_token>
-        <key>...</key>
-    </params>
-</request>
-```
+```                        
 
 * _auth_token_ - auth token string (string, optional)
-* _track_id_ - id of track. Alias _name_ supported but deprecated
-* _key_ - shared track key
+* _category_name_ - filter tracks by category (string, optional)
 
 **Response:**
 ```
