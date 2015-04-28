@@ -276,13 +276,21 @@ Method loads track list.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <name>...</name>
+        <category_name>...</category_name>
+        <space>...</space>
+
+        <radius>...</radius>
+        <latitude>...</latitude>
+        <longitude>...</longitude>
     </params>
 </request>
 ```                        
 
 * _auth_token_ - auth token string (string, optional)
 * _category_name_ - filter tracks by category (string, optional)
+* _space_ - load private, public or all tracks. 'all' is default
+
+* _radius_, _latitude_, _longitude_ - optional circle to filter tracks
 
 **Response:**
 ```
