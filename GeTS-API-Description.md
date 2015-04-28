@@ -2,7 +2,7 @@
 [Authorization using Google account](#googleAuth)  
 [Load points](#loadPoints)  
 [Get Categories](#getCategories)  
-[Create or update track](#createTrack)  
+[Create track](#createTrack)  
 [Load tracks list](#loadTracks)  
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
@@ -222,7 +222,7 @@ Method creates category. It requires admin rights.
 ```
 
 <a name="createTrack"/>
-## Create or update track
+## Create track
 
 Method creates or updates track.
 
@@ -238,7 +238,7 @@ Method creates or updates track.
         <url>...</url>
         <lang>...</lang>
         <category_id>...</category_id>
-        <update>...</update>
+        <photoUrl>...</photoUrl>
     </params>
 </request>
 ```    
@@ -249,7 +249,7 @@ Method creates or updates track.
 * _url_ - track's url (string)
 * _lang_ - track's language (language code string)
 * _category_id_ - id of track's category
-* _update_ - should track be updated if exists (boolean, optional, default=false)
+* _photoUrl_ - optional url of photo
 
 **Response:**
 ```
