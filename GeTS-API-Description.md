@@ -8,11 +8,11 @@
 [Delete track](#deleteTrack)  
 [Add point](#addPoint)  
 [Delete point](#deletePoint)  
-[Update point](#updatePoint)
-[Share track](#shareTrack)
-[Unshare track](#unshareTrack)
-[Subscribe track](#subscribeTrack)
-[Unsubscribe track](#unsubscribeTrack)
+[Update point](#updatePoint)  
+[Share track](#shareTrack)  
+[Unshare track](#unshareTrack)  
+[Subscribe track](#subscribeTrack)  
+[Unsubscribe track](#unsubscribeTrack)  
 
 <a name="googleAuth"/>
 ## Authorization using Google account
