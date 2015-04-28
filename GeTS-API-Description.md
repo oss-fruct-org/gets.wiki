@@ -613,3 +613,38 @@ Get key for sharing track with other users
     </content> 
 </response>
 ```
+
+<a name="shareTrack">
+### Share track
+
+Remove share with key
+
+**Request: http://oss.fruct.org/projects/gets/service/sharing/unshareTrack.php**
+```
+<request>
+  <params>
+    <auth_token>...</auth_token>
+    <key>...</key>
+  </params>
+</request>
+```
+
+* _auth_token_ - auth token string (string)
+* _key_ - key of track share (string)
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+    <content>
+       success
+    </content> 
+</response>
+```
+Error codes:
+* 0 - success
+* 1 - invalid key
