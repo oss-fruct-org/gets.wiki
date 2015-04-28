@@ -347,13 +347,23 @@ Method loads content of track.
 <request>
     <params>
         <auth_token>...</auth_token>
-        <category_name>...</category_name>
+        <track_id>...</track_id>
+    </params>
+</request>
+```
+or
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <key>...</key>
     </params>
 </request>
 ```
                         
 * _auth_token_ - auth token string (string, optional)
-* _name_ - name of track (string)
+* _track_id_ - id of track (string)
+* _key_ - key of track share (string)
 
 **Response:**
 ```
