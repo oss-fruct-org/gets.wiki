@@ -8,7 +8,11 @@
 [Delete track](#deleteTrack)  
 [Add point](#addPoint)  
 [Delete point](#deletePoint)  
-[Update point](#updatePoint)  
+[Update point](#updatePoint)
+[Share track](#shareTrack)
+[Unshare track](#unshareTrack)
+[Subscribe track](#subscribeTrack)
+[Unsubscribe track](#unsubscribeTrack)
 
 <a name="googleAuth"/>
 ## Authorization using Google account
@@ -573,5 +577,39 @@ Delete point from given track or category
         <code>...</code>
         <message>...</message>
     </status>
+</response>
+```
+
+<a name="shareTrack">
+### Share track
+
+Get key for sharing track with other users
+
+**Request: http://oss.fruct.org/projects/gets/service/sharing/shareTrack.php**
+```
+<request>
+  <params>
+    <auth_token>...</auth_token>
+    <track_id>...</track_id>
+    <limit>...</limit>
+  </params>
+</request>
+```
+
+* _auth_token_ - auth token string (string)
+* _track_id_ - id of track (string)
+* _limit_ - limit subscriptions. Allowed values are positive numbers of 'unlimited'
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+    <content>
+        <key>...</key>
+    </content> 
 </response>
 ```
