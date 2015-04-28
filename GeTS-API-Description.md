@@ -614,8 +614,8 @@ Get key for sharing track with other users
 </response>
 ```
 
-<a name="shareTrack">
-### Share track
+<a name="unshareTrack">
+### Unshare track
 
 Remove share with key
 
@@ -648,3 +648,41 @@ Remove share with key
 Error codes:
 * 0 - success
 * 1 - invalid key
+
+<a name="subscribeTrack">
+### Subscribe track
+
+Subscribe track with key
+
+**Request: http://oss.fruct.org/projects/gets/service/sharing/subscribeTrack.php**
+```
+<request>
+  <params>
+    <auth_token>...</auth_token>
+    <key>...</key>
+  </params>
+</request>
+```
+
+* _auth_token_ - auth token string (string)
+* _key_ - key (string)
+
+**Response:**
+
+```
+<response>
+    <status>
+        <code>...</code>
+        <message>...</message>
+    </status>
+    <content>
+        <track_id>...</track_id>
+    </content> 
+</response>
+```
+
+Error codes:
+* 0 - success
+* 1 - key invalid
+* 2 - key expired
+* 3 - channel already subscribed
