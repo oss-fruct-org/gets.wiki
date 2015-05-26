@@ -435,7 +435,6 @@ Method updates existing track.
                         
 * _auth_token_ - auth token string (string)
 * _track_id_ - id of track (string)
-
 * _name_ - new name of track (string)
 * _description_ - new description of track (string)
 * _url_ - new url of track (string)
@@ -448,9 +447,9 @@ Method updates existing track.
 <response>
     <status>
         <code>0</code>
-        <message>Channel successfully removed</message>
+        <message>success</message>
     </status>
-    <content>Removed 1 channel(s)</content>
+    <content>success</content>
 </response>
 ```
 
