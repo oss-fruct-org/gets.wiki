@@ -7,6 +7,8 @@
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
 [Update track](#updateTrack)  
+[Publish](#publishTrack)  
+[Unpublish](#unpublishTrack)  
 [Add point](#addPoint)  
 [Delete point](#deletePoint)  
 [Update point](#updatePoint)  
@@ -441,6 +443,74 @@ Method updates existing track.
 * _category_id_ - new category_id of track (integer)
 * _lang_ - new language of track (string)
 * _photoUrl_ - new photo url of track (string)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content>success</content>
+</response>
+```
+
+<a name="publish"/>
+## Publish
+
+Method publishes existing track, private channel or polygon to public space.
+
+**Request should be http://oss.fruct.org/projects/gets/service/publish.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <track_name>...</track_name>
+        <!-- or -->
+        <category_id>...</category_id>
+    </params>
+</request>
+```
+                        
+* _auth_token_ - auth token string (string)
+* _track_name_ - name of track (string)
+* _category_id_ - id of private category (string)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>success</message>
+    </status>
+    <content>success</content>
+</response>
+```
+
+<a name="unpublishTrack"/>
+## Unpublish
+
+Method removes existing track, private channel or polygon from public space.
+
+**Request should be http://oss.fruct.org/projects/gets/service/unpublish.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <track_name>...</track_name>
+        <!-- or -->
+        <category_id>...</category_id>
+    </params>
+</request>
+```
+                        
+* _auth_token_ - auth token string (string)
+* _track_name_ - name of track (string)
+* _category_id_ - id of private category (string)
 
 **Response:**
 ```
