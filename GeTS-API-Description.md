@@ -7,8 +7,8 @@
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
 [Update track](#updateTrack)  
-[Publish](#publishTrack)  
-[Unpublish](#unpublishTrack)  
+[Publish](#publish)  
+[Unpublish](#unpublish)  
 [Add point](#addPoint)  
 [Delete point](#deletePoint)  
 [Update point](#updatePoint)  
@@ -489,7 +489,7 @@ Method publishes existing track, private channel or polygon to public space.
 </response>
 ```
 
-<a name="unpublishTrack"/>
+<a name="unpublish"/>
 ## Unpublish
 
 Method removes existing track, private channel or polygon from public space.
