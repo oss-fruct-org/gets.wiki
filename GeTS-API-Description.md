@@ -6,6 +6,7 @@
 [Load tracks list](#loadTracks)  
 [Load track](#loadTrack)  
 [Delete track](#deleteTrack)  
+[Update track](#updateTrack)  
 [Add point](#addPoint)  
 [Delete point](#deletePoint)  
 [Update point](#updatePoint)  
@@ -403,6 +404,44 @@ Method deletes existing track.
                         
 * _auth_token_ - auth token string (string)
 * _name_ - name of track (string)
+
+**Response:**
+```
+<response>
+    <status>
+        <code>0</code>
+        <message>Channel successfully removed</message>
+    </status>
+    <content>Removed 1 channel(s)</content>
+</response>
+```
+
+<a name="updateTrack"/>
+## Update track
+
+Method updates existing track.
+
+**Request should be http://oss.fruct.org/projects/gets/service/updateTrack.php**
+
+**Request:**
+```
+<request>
+    <params>
+        <auth_token>...</auth_token>
+        <track_id>...</track_id>
+    </params>
+</request>
+```
+                        
+* _auth_token_ - auth token string (string)
+* _track_id_ - id of track (string)
+
+* _name_ - new name of track (string)
+* _description_ - new description of track (string)
+* _url_ - new url of track (string)
+* _category_id_ - new category_id of track (integer)
+* _lang_ - new language of track (string)
+* _photoUrl_ - new photo url of track (string)
 
 **Response:**
 ```
