@@ -1,22 +1,19 @@
-Поддерживаются следующие варианты развертывания сервиса GeTS:
-* сервис на базе новой БД geo2tag
-* сервис на базе существующей БД geo2tag 
+1. Установить PostgreSQL
 
-## сервис на базе новой БД geo2tag
-Отличительной особенностью этого варианта является подготовка БД geo2tag к дальнейшему использованию
+1. Склонировать репозиторий с исходным кодом git clone https://github.com/oss-fruct-org/gets.git
 
-Шаги развертывания:
+1. Разместить каталоги service и web-client не сервере для доступа по протоколу http
 
-1. установить базу geo2tag
+1. Создать базу данных используя схему https://github.com/oss-fruct-org/gets/blob/master/db/create_the_tables.sql
 
-1. получить содержимое репозитория GeTS (git clone https://github.com/oss-fruct-org/gets.git)
-
-1. добавить в базу дополнительные таблицы описанные в каталоге [db](https://github.com/oss-fruct-org/gets/tree/master/db) репозитория проекта
-
-1. выполнить развертывание и подключение сервера GeTS
-
-## Настройка GeTS
+1. Создать с таблице users пользователя админа
 
 1. На сайте https://console.developers.google.com создается новый проект и в разделе credentials создается новый client ID для веб приложений.
 
-1. В файле service/include/config.inc указываются адрес сервера geo2tag, адрес сервиса GeTS и параметры работы с Google.
+1. В файле service/include/config.inc указываются адрес сервиса GeTS (GETS_SERVER_URL, UPLOAD_URL), учетные данные пользователя админа (GEO2TAG_USER, GEO2TAG_PASSWORD, GEO2TAG_EMAIL), настройка работы с БД (GEO2TAG_DB_STRING) и параметры работы с Google (GOOGLE_APP_NAME, GOOGLE_CLIENT_ID, GOOGLE_SECRET_ID).
+
+1. В файле web-client/dist/actions/utils/config.inc указывается адрес GeTS сервера
+
+1. В окне браузера открыть веб-клиент
+
+1. Выполнить авторизацию пользователя
