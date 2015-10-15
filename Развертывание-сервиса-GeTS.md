@@ -3,6 +3,7 @@
 1. настроить права доступа к БД PostgreSQL (пароль пользователя postgres (postgres) и разрешение на доступ в файле pg_hba.conf)
 
 OpenSuse: /var/lib/pgsql/data/pg_hba.conf
+
 Ubuntu: /etc/postgresql/*/main/pg_hba.conf
 
 1. Склонировать репозиторий с исходным кодом git clone https://github.com/oss-fruct-org/gets.git
@@ -13,7 +14,7 @@ Ubuntu: /etc/postgresql/*/main/pg_hba.conf
 
 1. проверить доступ к БД
 
-> psql geo2tag -U geo2tag <<< "select * from users;"
+    psql geo2tag -U geo2tag <<< "select * from users;"
 
 1. Разместить каталоги service и web-client не сервере для доступа по протоколу http
 
@@ -21,7 +22,7 @@ Ubuntu: /etc/postgresql/*/main/pg_hba.conf
 
 1. проверить работу сервиса
 
-> curl -d "<request><params></params></request>" [GETS_SERVICE_URL]/getCategorues.php
+    curl -d "<request><params></params></request>" [GETS_SERVICE_URL]/getCategorues.php
 
 1. На сайте https://console.developers.google.com создается новый проект и в разделе credentials создается новый client ID для веб приложений (адрес сервиса с окончанием "service/include/GoogleAuth.php").
 
