@@ -1,7 +1,9 @@
 1. Установить PostgreSQL
 
 1. настроить права доступа к БД PostgreSQL (пароль пользователя postgres (postgres) и разрешение на доступ в файле pg_hba.conf)
+
     OpenSuse: /var/lib/pgsql/data/pg_hba.conf
+
     Ubuntu: /etc/postgresql/*/main/pg_hba.conf
 
 1. Склонировать репозиторий с исходным кодом git clone https://github.com/oss-fruct-org/gets.git
